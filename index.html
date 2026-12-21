@@ -262,8 +262,41 @@
                 <div class="flex flex-col-reverse px-2 lg:px-8 lg:first:pl-0"><dt class="text-sm text-muted">days of sessions, hybrid mode</dt><dd class="font-serif text-4xl font-semibold tabular-nums text-ink">3</dd></div>
                 <div class="flex flex-col-reverse px-2 lg:px-8 lg:first:pl-0"><dt class="text-sm text-muted">research tracks</dt><dd class="font-serif text-4xl font-semibold tabular-nums text-ink">8</dd></div>
                 <div data-workshop class="flex flex-col-reverse px-2 lg:px-8 lg:first:pl-0"><dt class="text-sm text-muted">hands-on workshops</dt><dd class="font-serif text-4xl font-semibold tabular-nums text-ink">4</dd></div>
-                <div data-workshop class="flex flex-col-reverse px-2 lg:px-8 lg:first:pl-0"><dt class="text-sm text-muted">total prize pool</dt><dd class="font-serif text-4xl font-semibold tabular-nums text-ink">₹72,500</dd></div>
+                <div data-workshop class="flex flex-col-reverse px-2 lg:px-8 lg:first:pl-0"><dt class="text-sm text-muted">total prize pool</dt><dd class="font-serif text-4xl font-semibold tabular-nums text-ink">₹82,500</dd></div>
             </dl>
+        </section>
+
+        <!-- Prize highlight -->
+        <style>
+            .prizes{background:#070605;color:#e2e8f0}
+            .prizes-in{max-width:80rem;margin:0 auto;padding:3.5rem 1.5rem;display:grid;gap:2.5rem}
+            .prizes h2{font-family:Newsreader,Georgia,serif;font-size:1.5rem;font-weight:600;color:#fff}
+            .prizes-total{margin:.5rem 0;font-family:Newsreader,Georgia,serif;font-size:clamp(3.5rem,11vw,6.5rem);font-weight:700;line-height:1;color:#f2b84b;font-variant-numeric:tabular-nums}
+            .prizes a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+            .prizes ul{list-style:none;margin:0;padding:0}
+            .prize-row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.85rem 0;border-bottom:1px solid #33302b}
+            .prize-row strong{font-family:Newsreader,Georgia,serif;font-size:1.5rem;color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+            .prize-top{border-bottom:2px solid #f2b84b}
+            .prize-top strong{font-size:2.25rem;color:#f2b84b}
+            .prize-kind strong{font-size:1rem;max-width:12rem}
+            @media (min-width:900px){.prizes-in{grid-template-columns:5fr 7fr;gap:4rem;align-items:center;padding:4.5rem 2rem}}
+        </style>
+        <section id="prizes" data-workshop class="prizes" aria-labelledby="prizes-title">
+            <div class="prizes-in">
+                <div>
+                    <h2 id="prizes-title">Total prize pool</h2>
+                    <p class="prizes-total">₹82,500</p>
+                    <p>Win in competitions and paper presentation. <a href="#workshops">See the competitions</a></p>
+                </div>
+                <ul>
+                    <li class="prize-row prize-top"><span>24-Hour Hackathon</span><strong>₹50,000</strong></li>
+                    <li class="prize-row"><span>Best paper presentation</span><strong>₹10,000</strong></li>
+                    <li class="prize-row"><span>Robo Sumo</span><strong>₹7,500</strong></li>
+                    <li class="prize-row"><span>Robo Maze</span><strong>₹7,500</strong></li>
+                    <li class="prize-row"><span>Tag Team Duo Wiring / Debugging</span><strong>₹7,500</strong></li>
+                    <li class="prize-row prize-kind"><span>3D Modelling</span><strong>3D-printed copy of the winning model</strong></li>
+                </ul>
+            </div>
         </section>
 
         <div class="circuit-bg overflow-hidden">
@@ -327,6 +360,10 @@
                                 <div class="grid gap-1 py-3.5 sm:grid-cols-3 sm:gap-4">
                                     <dt class="text-sm font-semibold text-ink">Presentation</dt>
                                     <dd class="text-sm sm:col-span-2">In person at FISAT, or online via Google Meet for outstation authors. Slots are e-mailed to registered authors.</dd>
+                                </div>
+                                <div class="grid gap-1 py-3.5 sm:grid-cols-3 sm:gap-4">
+                                    <dt class="text-sm font-semibold text-ink">Best paper presentation</dt>
+                                    <dd class="text-sm sm:col-span-2">Prize pool: ₹10,000</dd>
                                 </div>
                                 <div class="grid gap-1 py-3.5 sm:grid-cols-3 sm:gap-4">
                                     <dt class="text-sm font-semibold text-ink">Publication</dt>
@@ -515,13 +552,13 @@
                     <article class="card flex flex-col justify-between">
                         <div>
                             <div class="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm">
-                                <span class="font-semibold text-brand-text">With IEDC</span>
+                                <span class="font-semibold text-brand-text">IEDC</span>
                                 <span class="rounded-full border border-line2 bg-surface px-3 py-0.5 font-medium text-ink">Prize pool: ₹50,000</span>
                             </div>
                             <h3 class="font-serif text-xl font-semibold">24-Hour Hackathon</h3>
                             <p class="mt-2 text-sm leading-relaxed">An intensive overnight build sprint on real-world engineering problems, building rapid prototyping, hardware-software integration, problem scoping and technical pitching skills. Food is included, and winners get a hostel stay.</p>
                             <p class="mt-3 text-sm text-muted">Team of 4 · Thu 28 Jan to Fri 29 Jan, noon</p>
-                            <p class="mb-6 mt-1 text-sm font-semibold text-ink">Fee: ₹500 team registration + ₹500 per person (food included). FISATians get 50% off.</p>
+                            <p class="mb-6 mt-1 text-sm font-semibold text-ink">Fee: ₹500 team registration + ₹500 per person (food included). FISATians get 50% off.<span class="mt-1 block font-normal text-muted">E.g. for 4 members: 4 × ₹500 + ₹500 = ₹2,500 total</span></p>
                         </div>
                         <button type="button" data-register="hackathon" class="btn-secondary w-full">Register for the Hackathon</button>
                     </article>
@@ -533,7 +570,7 @@
                             </div>
                             <h3 class="font-serif text-xl font-semibold">Robo Sumo</h3>
                             <p class="mt-2 text-sm leading-relaxed">Two robots try to push each other out of a circular ring (dohyo). Develops chassis design, motor and driver selection, sensor integration and power management.</p>
-                            <p class="mt-3 text-sm text-muted">Team size to be announced · 29 January</p>
+                            <p class="mt-3 text-sm text-muted">Maximum 4 persons per team · 29 January</p>
                             <p class="mb-6 mt-1 text-sm font-semibold text-ink">Fee: ₹500 per person</p>
                         </div>
                         <button type="button" data-register="robosumo" class="btn-secondary w-full">Register for Robo Sumo</button>
@@ -546,7 +583,7 @@
                             </div>
                             <h3 class="font-serif text-xl font-semibold">Robo Maze</h3>
                             <p class="mt-2 text-sm leading-relaxed">Autonomous bots navigate and solve complex grid mazes in minimal time. Builds algorithm optimisation, sensor calibration, control logic and real-time embedded debugging.</p>
-                            <p class="mt-3 text-sm text-muted">Team size to be announced · 29 January</p>
+                            <p class="mt-3 text-sm text-muted">Maximum 4 persons per team · 29 January</p>
                             <p class="mb-6 mt-1 text-sm font-semibold text-ink">Fee: ₹500 per person</p>
                         </div>
                         <button type="button" data-register="robomaze" class="btn-secondary w-full">Register for Robo Maze</button>
@@ -567,12 +604,12 @@
                     <article class="card flex flex-col justify-between">
                         <div>
                             <div class="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm">
-                                <span class="font-semibold text-brand-text">With IDEA Lab</span>
+                                <span class="font-semibold text-brand-text">IDEA Lab</span>
                                 <span class="rounded-full border border-line2 bg-surface px-3 py-0.5 font-medium text-ink">Prize pool: Printed copy of winning model</span>
                             </div>
                             <h3 class="font-serif text-xl font-semibold">3D Modelling</h3>
                             <p class="mt-2 text-sm leading-relaxed">A timed CAD competition to create functional, print-ready 3D engineering models. Develops spatial visualisation, parametric CAD workflows and design for manufacturing. The winner receives a physical 3D-printed copy of the exact model they designed.</p>
-                            <p class="mt-3 text-sm text-muted">Team size to be announced · 29 January</p>
+                            <p class="mt-3 text-sm text-muted">Maximum 4 persons per team · 29 January</p>
                             <p class="mb-6 mt-1 text-sm font-semibold text-ink">Fee: ₹500 per person</p>
                         </div>
                         <button type="button" data-register="modelling3d" class="btn-secondary w-full">Register for 3D Modelling</button>
@@ -585,11 +622,10 @@
                         <div>
                             <div class="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm">
                                 <span class="font-semibold text-brand-text">Workshop A</span>
-                                <span class="rounded-full border border-line2 bg-surface px-3 py-0.5 font-medium text-ink">30 Jan · with IEEE</span>
                             </div>
                             <h3 class="font-serif text-xl font-semibold">PCB Design</h3>
                             <p class="mt-2 text-sm leading-relaxed">Schematic capture, component footprinting, multi-layer routing, design rule checks and Gerber generation, from circuit concept to fabrication-ready board.</p>
-                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹300 per person</p>
+                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹250 per person</p>
                         </div>
                         <button type="button" data-register="pcbW" class="btn-secondary w-full">Register for this workshop</button>
                     </article>
@@ -597,11 +633,10 @@
                         <div>
                             <div class="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm">
                                 <span class="font-semibold text-brand-text">Workshop B</span>
-                                <span class="rounded-full border border-line2 bg-surface px-3 py-0.5 font-medium text-ink">30 Jan · with IEEE</span>
                             </div>
                             <h3 class="font-serif text-xl font-semibold">VLSI</h3>
                             <p class="mt-2 text-sm leading-relaxed">Modern VLSI concepts and semiconductor design flows, building readiness for chip design, verification and core electronics careers.</p>
-                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹300 per person</p>
+                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹250 per person</p>
                         </div>
                         <button type="button" data-register="vlsiW" class="btn-secondary w-full">Register for this workshop</button>
                     </article>
@@ -609,11 +644,10 @@
                         <div>
                             <div class="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm">
                                 <span class="font-semibold text-brand-text">Workshop C</span>
-                                <span class="rounded-full border border-line2 bg-surface px-3 py-0.5 font-medium text-ink">30 Jan · with IEEE</span>
                             </div>
                             <h3 class="font-serif text-xl font-semibold">Verilog</h3>
                             <p class="mt-2 text-sm leading-relaxed">Hands-on HDL training in digital logic modelling, testbench writing, simulation and RTL synthesis workflows.</p>
-                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹300 per person</p>
+                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹250 per person</p>
                         </div>
                         <button type="button" data-register="verilogW" class="btn-secondary w-full">Register for this workshop</button>
                     </article>
@@ -621,11 +655,10 @@
                         <div>
                             <div class="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm">
                                 <span class="font-semibold text-brand-text">Workshop D</span>
-                                <span class="rounded-full border border-line2 bg-surface px-3 py-0.5 font-medium text-ink">30 Jan · with IEEE</span>
                             </div>
                             <h3 class="font-serif text-xl font-semibold">Deep Learning</h3>
                             <p class="mt-2 text-sm leading-relaxed">Building, training and deploying neural network models for engineering applications, linking AI/ML pipelines with hardware-aware thinking.</p>
-                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹300 per person</p>
+                            <p class="mb-6 mt-3 text-sm font-semibold text-ink">Fee: ₹250 per person</p>
                         </div>
                         <button type="button" data-register="dlW" class="btn-secondary w-full">Register for this workshop</button>
                     </article>
@@ -868,7 +901,7 @@
                                     <tr>
                                         <th scope="row" class="px-6 py-4 font-semibold text-ink">Workshops (each)</th>
                                         <td class="px-6 py-4">PCB Design, VLSI, Verilog or Deep Learning</td>
-                                        <td class="px-6 py-4 text-right text-base font-semibold tabular-nums text-ink">₹300 per person</td>
+                                        <td class="px-6 py-4 text-right text-base font-semibold tabular-nums text-ink">₹250 per person</td>
                                     </tr>
                                     <tr>
                                         <th scope="row" class="px-6 py-4 font-semibold text-ink">Technical competitions</th>
